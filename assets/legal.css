@@ -10,8 +10,6 @@ a:hover { color: var(--acid); }
 .shell { width: min(1100px, calc(100% - 48px)); margin-inline: auto; }
 .site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; min-height: 88px; padding-block: 20px; border-bottom: 1px solid var(--line); }
 .brand { display: inline-flex; align-items: center; gap: 13px; font-weight: 800; letter-spacing: -.035em; text-decoration: none; }
-.brand img { display: block; width: 42px; height: 42px; padding: 4px; border: 1px solid var(--line); border-radius: 5px; }
-.brand span span { color: var(--acid); }
 .back-link, .kicker, .updated { font-family: "DM Mono", monospace; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
 .back-link, .updated { color: var(--muted); }
 main { max-width: 760px; margin: 0 auto; padding: 72px 0 88px; }
@@ -37,3 +35,5 @@ footer [aria-current="page"] { color: var(--paper); }
 .skip-link:focus { transform: translateY(0); color: var(--ink); }
 @media (max-width: 600px) { .shell { width: calc(100% - 32px); } main { padding-block: 48px 64px; } .contents { padding: 20px; } .back-link { font-size: .65rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.brand .wordmark { display: block; width: clamp(200px, 34vw, 294px); height: auto; }
