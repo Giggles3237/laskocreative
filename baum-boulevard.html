@@ -10,6 +10,13 @@
 <style>
 :root{color-scheme:light;--ink:#2a2119;--paper:#f9ecd3;--deep:#741b12;--gold:#e2a32c;--muted:#765d49;--line:#d9be94}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.5}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #ffad26;outline-offset:3px} .shell{max-width:1100px;margin:auto;padding:24px 24px 42px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:15px;font-size:.8rem;font-weight:bold;letter-spacing:.11em;text-transform:uppercase}header img{width:145px;height:auto}header span{color:var(--muted);text-align:right}.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:42px;align-items:center;margin:32px 0 28px}.cover{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:5px;box-shadow:7px 12px 22px #3b130b26}.eyebrow{font-weight:800;font-size:.79rem;letter-spacing:.13em;text-transform:uppercase;color:var(--deep)}h1{font-family:Georgia,serif;font-weight:900;letter-spacing:-.045em;line-height:.99;font-size:clamp(2.6rem,6vw,5.25rem);margin:.28em 0 .12em;color:var(--deep)}.subtitle{font-size:clamp(1.1rem,3vw,1.5rem);font-weight:800;letter-spacing:.04em;color:#a74b11;text-transform:uppercase;margin:10px 0 18px}.intro{font-size:1.1rem;margin:0 0 23px}.action{display:inline-flex;align-items:center;justify-content:center;gap:11px;background:var(--deep);border:2px solid var(--deep);color:#fff5de;text-decoration:none;min-height:53px;border-radius:6px;padding:12px 22px;font-size:1.05rem;font-weight:750}.action:hover{background:#942617}.small{font-size:.85rem;color:var(--muted);margin:12px 0 0}.stripe{height:12px;border-radius:9px;background:linear-gradient(to bottom,#e8a92c 0 33%,#dc6a1d 33% 66%,#8b2519 66% 100%);margin:8px 0 26px}.player{background:#30251f;color:#fff2d6;border-radius:13px;padding:17px 18px 10px;margin:0 0 30px;box-shadow:0 4px 12px #3a251528;scroll-margin-top:12px}.player-top{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:10px}.player-kicker{text-transform:uppercase;letter-spacing:.13em;font-size:.73rem;font-weight:bold;color:#f9bc56}.player-title{font-weight:750;font-size:1.08rem}.player a{color:#f9d792;font-size:.84rem;white-space:nowrap}.player iframe{width:100%;height:150px;display:block;border:0;border-radius:7px;background:#171717}.track-header{display:flex;justify-content:space-between;align-items:end;gap:18px;border-bottom:2px solid var(--deep);padding-bottom:10px}h2{margin:0;color:var(--deep);font-size:1.6rem;letter-spacing:-.03em}.track-header span{color:var(--muted);font-size:.88rem}.side-label{font-weight:850;color:var(--deep);font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;margin:21px 0 6px}.tracks{list-style:none;margin:0;padding:0}.track{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.number{font-family:Georgia,serif;color:var(--muted);font-size:1.17rem;font-weight:bold}.person{display:block;font-size:1.12rem;font-weight:800;line-height:1.2}.song{display:block;font-size:.95rem;color:#4b3628}.genre{display:block;font-size:.83rem;color:var(--muted);margin-top:2px}.guest{font-size:.65rem;color:#fff;background:var(--deep);border-radius:3px;padding:2px 5px;vertical-align:2px}.select-track{font:inherit;font-size:.9rem;font-weight:700;border:1px solid var(--deep);background:#ffefd9;color:var(--deep);border-radius:6px;padding:10px 14px;cursor:pointer;min-height:44px}.select-track:hover,.select-track[aria-pressed=true]{background:var(--deep);color:#fff5de}.direct{display:flex;align-items:center;justify-content:center;text-decoration:none;width:44px;min-height:44px;color:var(--deep);font-size:1.17rem;border-radius:6px;border:1px solid var(--line)}footer{margin-top:34px;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);padding-top:16px}.note{margin:.5rem 0} @media(max-width:650px){.shell{padding:18px 16px 30px}.hero{grid-template-columns:1fr;gap:20px;margin-top:22px}.cover{max-width:440px;margin:auto}.hero-text{text-align:left}.action{width:100%}.track{grid-template-columns:28px minmax(0,1fr) auto auto;gap:6px}.select-track{padding:9px 10px}.select-track span{display:none}.direct{width:36px}.player{padding:12px}.player iframe{height:160px}header img{width:130px} header span{font-size:.68rem}.player-top{flex-wrap:wrap}}
+
+.track-lyrics{grid-column:2 / -1;border:1px solid var(--line);border-radius:6px;background:#fff3df;margin:0 0 2px;overflow:hidden}
+.track-lyrics summary{padding:10px 14px;min-height:44px;cursor:pointer;color:var(--deep);font-weight:750;font-size:.9rem;display:list-item}
+.track-lyrics summary:hover{background:#f4dfbb}.track-lyrics summary:focus-visible{outline:3px solid #ffad26;outline-offset:-3px}
+.track-lyrics[open] summary{border-bottom:1px solid var(--line);background:#f8e6c6}
+.lyrics-body{padding:18px 20px 23px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem;line-height:1.6;max-width:720px;margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+@media(max-width:650px){.track-lyrics{grid-column:1 / -1;margin:3px 0}.lyrics-body{padding:14px 12px 18px}}
 </style></head><body><main class="shell">
 <header><a href="/" aria-label="Lasko Creative home"><img src="/assets/laskocreative-wordmark.webp" alt="Lasko Creative"></a><span>December 2026 • Showroom sessions</span></header>
 <section class="hero" aria-label="Album"><img class="cover" src="/assets/baum-boulevard-cover.webp" width="1254" height="1254" alt="Vintage Baum Boulevard album sleeve with cream BMW and red classic MINI, Pittsburgh skyline and yellow bridge.">
@@ -17,19 +24,746 @@
 <div class="stripe" aria-hidden="true"></div>
 <section class="player" id="player" aria-label="Selected song"><div class="player-top"><div><div class="player-kicker">Now selected</div><div id="current" class="player-title" aria-live="polite">Gregg Lewis · Gregg Lewis (Help Me Now!)</div></div><a id="song-link" href="https://suno.com/song/577aa24f-59c7-463d-9431-8cccdfc200b4" target="_blank" rel="noopener noreferrer">Open on Suno</a></div><iframe id="suno-player" src="https://suno.com/embed/577aa24f-59c7-463d-9431-8cccdfc200b4" allow="autoplay" title="Suno player: Gregg Lewis (Help Me Now!)" loading="lazy"></iframe><p class="small" style="color:#d9c7a9;margin:7px 0 0">Choose a track below then tap play in the player.</p></section>
 <div class="track-header"><h2>The track list</h2><span>13 tracks · selected album takes</span></div>
-<p class="side-label">Side A · On the showroom floor</p><ol class="tracks"><li class="track"><span class="number">01</span><div class="track-name"><span class="person">Gregg Lewis</span><span class="song">Gregg Lewis (Help Me Now!)</span><span class="genre">Avant-garde blues rock</span></div><button type="button" class="select-track" data-id="577aa24f-59c7-463d-9431-8cccdfc200b4" data-name="Gregg Lewis (Help Me Now!)" data-person="Gregg Lewis" aria-label="Select Gregg Lewis's track" aria-pressed="true">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/577aa24f-59c7-463d-9431-8cccdfc200b4" target="_blank" rel="noopener noreferrer" aria-label="Open Gregg Lewis (Help Me Now!) on Suno">↗</a></li>
-<li class="track"><span class="number">02</span><div class="track-name"><span class="person">River</span><span class="song">Cruising Baum Boulevard</span><span class="genre">Yacht rock</span></div><button type="button" class="select-track" data-id="971bfd77-94c2-4a8c-b040-7d20012146b8" data-name="Cruising Baum Boulevard" data-person="River" aria-label="Select River's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/971bfd77-94c2-4a8c-b040-7d20012146b8" target="_blank" rel="noopener noreferrer" aria-label="Open Cruising Baum Boulevard on Suno">↗</a></li>
-<li class="track"><span class="number">03</span><div class="track-name"><span class="person">Greg Riley</span><span class="song">Greg Riley's Roller Showroom</span><span class="genre">Roller-disco funk</span></div><button type="button" class="select-track" data-id="50107be7-de57-4b7d-9634-2c54ed71b4af" data-name="Greg Riley's Roller Showroom" data-person="Greg Riley" aria-label="Select Greg Riley's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/50107be7-de57-4b7d-9634-2c54ed71b4af" target="_blank" rel="noopener noreferrer" aria-label="Open Greg Riley's Roller Showroom on Suno">↗</a></li>
-<li class="track"><span class="number">04</span><div class="track-name"><span class="person">Ed Matthew</span><span class="song">Ed Matthew</span><span class="genre">Atmospheric art pop</span></div><button type="button" class="select-track" data-id="263fa7c9-eda4-4040-ab1f-995281c0c427" data-name="Ed Matthew" data-person="Ed Matthew" aria-label="Select Ed Matthew's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/263fa7c9-eda4-4040-ab1f-995281c0c427" target="_blank" rel="noopener noreferrer" aria-label="Open Ed Matthew on Suno">↗</a></li>
-<li class="track"><span class="number">05</span><div class="track-name"><span class="person">Mary</span><span class="song">Mary Makes the Parade (I've Got a Question!)</span><span class="genre">Cartoon-circus pop</span></div><button type="button" class="select-track" data-id="964039ee-fac9-4e8c-87cb-b31ee37986bb" data-name="Mary Makes the Parade (I've Got a Question!)" data-person="Mary" aria-label="Select Mary's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/964039ee-fac9-4e8c-87cb-b31ee37986bb" target="_blank" rel="noopener noreferrer" aria-label="Open Mary Makes the Parade (I've Got a Question!) on Suno">↗</a></li></ol>
-<p class="side-label">Side B · After hours</p><ol class="tracks" start="6"><li class="track"><span class="number">06</span><div class="track-name"><span class="person">Morgan</span><span class="song">Secret Mission at the Showroom</span><span class="genre">Cinematic spy noir</span></div><button type="button" class="select-track" data-id="e5d8dbf2-c6d3-4750-bb4b-08f8393adcb2" data-name="Secret Mission at the Showroom" data-person="Morgan" aria-label="Select Morgan's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/e5d8dbf2-c6d3-4750-bb4b-08f8393adcb2" target="_blank" rel="noopener noreferrer" aria-label="Open Secret Mission at the Showroom on Suno">↗</a></li>
-<li class="track"><span class="number">07</span><div class="track-name"><span class="person">Tiffany</span><span class="song">Tiffany, Set the Day in Motion</span><span class="genre">Acid jazz / neo-soul</span></div><button type="button" class="select-track" data-id="47d75254-9a72-48e7-bd1a-e66104dd0f8a" data-name="Tiffany, Set the Day in Motion" data-person="Tiffany" aria-label="Select Tiffany's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/47d75254-9a72-48e7-bd1a-e66104dd0f8a" target="_blank" rel="noopener noreferrer" aria-label="Open Tiffany, Set the Day in Motion on Suno">↗</a></li>
-<li class="track"><span class="number">08</span><div class="track-name"><span class="person">Chris</span><span class="song">Chris Lasko</span><span class="genre">Theatrical funk-rock</span></div><button type="button" class="select-track" data-id="081f91bb-add5-4535-8ec5-2d0a6f4b1026" data-name="Chris Lasko" data-person="Chris" aria-label="Select Chris's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/081f91bb-add5-4535-8ec5-2d0a6f4b1026" target="_blank" rel="noopener noreferrer" aria-label="Open Chris Lasko on Suno">↗</a></li>
-<li class="track"><span class="number">09</span><div class="track-name"><span class="person">J–Edge <span class="guest">GUEST</span></span><span class="song">Baum Boulevard</span><span class="genre">Old-school hip-hop</span></div><button type="button" class="select-track" data-id="b2534495-19c5-4f23-a09f-88787d5dc6c2" data-name="Baum Boulevard" data-person="J–Edge" aria-label="Select J–Edge's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/b2534495-19c5-4f23-a09f-88787d5dc6c2" target="_blank" rel="noopener noreferrer" aria-label="Open Baum Boulevard on Suno">↗</a></li></ol>
-<p class="side-label">Bonus tracks · The Jim collection</p><ol class="tracks" start="10"><li class="track"><span class="number">10</span><div class="track-name"><span class="person">Jim</span><span class="song">Every Time I Turn Around (Jim's Not There)</span><span class="genre">Blues-rock stomp</span></div><button type="button" class="select-track" data-id="0693d614-dedb-4590-8a21-2d1fd513f6d0" data-name="Every Time I Turn Around (Jim's Not There)" data-person="Jim" aria-label="Select Jim's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/0693d614-dedb-4590-8a21-2d1fd513f6d0" target="_blank" rel="noopener noreferrer" aria-label="Open Every Time I Turn Around (Jim's Not There) on Suno">↗</a></li>
-<li class="track"><span class="number">11</span><div class="track-name"><span class="person">Jim</span><span class="song">Somewhere, Jim Forgot a Gift</span><span class="genre">Holiday power ballad</span></div><button type="button" class="select-track" data-id="a4e4fc0a-3391-4882-9d59-7ba66a201488" data-name="Somewhere, Jim Forgot a Gift" data-person="Jim" aria-label="Select Jim's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/a4e4fc0a-3391-4882-9d59-7ba66a201488" target="_blank" rel="noopener noreferrer" aria-label="Open Somewhere, Jim Forgot a Gift on Suno">↗</a></li></ol>
-<p class="side-label">Bonus tracks · The assistant search</p><ol class="tracks" start="12"><li class="track"><span class="number">12</span><div class="track-name"><span class="person">Gregg Lewis</span><span class="song">Anybody Seen an Assistant? · Take 1</span><span class="genre">Southern rock / blues rock</span></div><button type="button" class="select-track" data-id="5ea49ec7-7da2-4337-bc7e-8336f9bab3bc" data-name="Anybody Seen an Assistant? · Take 1" data-person="Gregg Lewis" aria-label="Select Anybody Seen an Assistant? take 1" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/5ea49ec7-7da2-4337-bc7e-8336f9bab3bc" target="_blank" rel="noopener noreferrer" aria-label="Open Anybody Seen an Assistant? take 1 on Suno">↗</a></li>
-<li class="track"><span class="number">13</span><div class="track-name"><span class="person">Gregg Lewis</span><span class="song">Anybody Seen an Assistant? · Take 2</span><span class="genre">Southern rock / blues rock</span></div><button type="button" class="select-track" data-id="4a86bc8c-c592-4cb2-95ae-a40a71c3f50e" data-name="Anybody Seen an Assistant? · Take 2" data-person="Gregg Lewis" aria-label="Select Anybody Seen an Assistant? take 2" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/4a86bc8c-c592-4cb2-95ae-a40a71c3f50e" target="_blank" rel="noopener noreferrer" aria-label="Open Anybody Seen an Assistant? take 2 on Suno">↗</a></li></ol>
+<p class="side-label">Side A · On the showroom floor</p><ol class="tracks"><li class="track"><span class="number">01</span><div class="track-name"><span class="person">Gregg Lewis</span><span class="song">Gregg Lewis (Help Me Now!)</span><span class="genre">Avant-garde blues rock</span></div><button type="button" class="select-track" data-id="577aa24f-59c7-463d-9431-8cccdfc200b4" data-name="Gregg Lewis (Help Me Now!)" data-person="Gregg Lewis" aria-label="Select Gregg Lewis's track" aria-pressed="true">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/577aa24f-59c7-463d-9431-8cccdfc200b4" target="_blank" rel="noopener noreferrer" aria-label="Open Gregg Lewis (Help Me Now!) on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+A brass teacup has demanded a parking space.
+The floor manager is a turnip wearing Gregg’s face.
+
+[Verse 1]
+Gregg Lewis walks in—two Gs at the end,
+A pocketful of keys and a map that won’t bend.
+The brochure’s doing cartwheels, the clock’s chewing string,
+A tiny sedan asks the chandelier to sing.
+
+[Chorus]
+Gregg Lewis! There’s a welcome in the wobble and the grin,
+Every curious wheel gets a little room to spin.
+Gregg Lewis! Good people, good cheer, good shoes—
+The showroom’s gone sideways, but nobody can lose!
+
+[Verse 2]
+A paper fox is pricing the clouds by the pound,
+The chairs have formed a union and are marching around.
+One glove salutes a teapot; the teapot says, “Why?”
+A test-drive sign grows whiskers and attempts to fly.
+
+[Shout]
+Help me now!
+
+[Instrumental Detour]
+[Two guitars clash in crooked counterpoint; drums stop, lurch, and scatter]
+[Talk-singing]
+One wheel says, “Tuesday!”
+The key dish says, “Moo!”
+Gregg Lewis keeps smiling—
+The brochure turns blue!
+
+[Verse 3]
+No grand parade required, no moon to be sold,
+Just a friendly hello and a story retold.
+Gregg Lewis makes space for the questions you choose,
+While a chrome little turnip tries on both shoes.
+
+[Shout]
+Help me now!
+
+[Final Chorus]
+Gregg Lewis! There’s a welcome in the wobble and the grin,
+Every curious wheel gets a little room to spin.
+Gregg Lewis! Good people, good cheer—
+[Sudden stop]
+The teapot bought the turnip. We’re out of here!</div></details></li>
+<li class="track"><span class="number">02</span><div class="track-name"><span class="person">River</span><span class="song">Cruising Baum Boulevard</span><span class="genre">Yacht rock</span></div><button type="button" class="select-track" data-id="971bfd77-94c2-4a8c-b040-7d20012146b8" data-name="Cruising Baum Boulevard" data-person="River" aria-label="Select River's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/971bfd77-94c2-4a8c-b040-7d20012146b8" target="_blank" rel="noopener noreferrer" aria-label="Open Cruising Baum Boulevard on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Verse 1]
+Morning rolls through the showroom glass
+Coffee cups and a steady pace
+You bring a little lift to the day
+With an easy grin and a ready hand
+
+[Pre-Chorus]
+When the to-do list starts to grow
+You keep things moving nice and slow
+
+[Chorus]
+River, cruising down Baum Boulevard
+Making every mile feel easy
+River, you bring the good days along
+With a bright hello and a steady song
+River, here’s to the way you make it all flow
+At BMW &amp; MINI of Pittsburgh, we’re glad you’re here, River
+
+[Verse 2]
+Keys get passed and the plans take shape
+A friendly word makes the whole day great
+No big speech, just the things you do
+A little more sunshine coming through
+
+[Pre-Chorus]
+And when the afternoon rolls in
+You’re still the one who brings the grin
+
+[Chorus]
+River, cruising down Baum Boulevard
+Making every mile feel easy
+River, you bring the good days along
+With a bright hello and a steady song
+River, here’s to the way you make it all flow
+At BMW &amp; MINI of Pittsburgh, we’re glad you’re here, River
+
+[Bridge]
+Take the long way past the old familiar signs
+Wave to the crew, let the good day unwind
+One more turn and the whole town knows
+Wherever you go, that good feeling goes
+
+[Saxophone Flourish]
+
+[Final Chorus]
+River, cruising down Baum Boulevard
+Making every mile feel easy
+River, you bring the good days along
+With a bright hello and a steady song
+River, here’s to the way you make it all flow
+At BMW &amp; MINI of Pittsburgh, we’re glad you’re here, River
+
+[Outro]
+River, keep that good day rolling
+River, we’re glad you’re here</div></details></li>
+<li class="track"><span class="number">03</span><div class="track-name"><span class="person">Greg Riley</span><span class="song">Greg Riley's Roller Showroom</span><span class="genre">Roller-disco funk</span></div><button type="button" class="select-track" data-id="50107be7-de57-4b7d-9634-2c54ed71b4af" data-name="Greg Riley's Roller Showroom" data-person="Greg Riley" aria-label="Select Greg Riley's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/50107be7-de57-4b7d-9634-2c54ed71b4af" target="_blank" rel="noopener noreferrer" aria-label="Open Greg Riley's Roller Showroom on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+Lace up, roll in, make a little room
+Tonight the whole place is ready to move
+
+[Verse 1]
+The wheels hit the floor and the grin says go
+A ribbon of color in the mirror-ball glow
+From the rink to the showroom, everybody’s in
+Come on, take a lap, let the good times begin
+
+[Pre-Chorus]
+Side by side, let the wheels roll free
+One more turn, come along with me
+
+[Chorus]
+Greg Riley! Hey! Greg Riley!
+Roll it, roll it, everybody say
+Greg Riley! Hey! Greg Riley!
+Round and round, let’s skate the night away
+Clap your hands, lean into the beat
+Greg Riley’s got the whole place on its feet
+
+[Verse 2]
+A little left turn, then a right-on-time glide
+Friendly faces moving shoulder to side
+No need for a reason, no need for a plan
+Just a rink-meets-showroom party where everybody can
+
+[Pre-Chorus]
+Side by side, let the wheels roll free
+One more turn, come along with me
+
+[Chorus]
+Greg Riley! Hey! Greg Riley!
+Roll it, roll it, everybody say
+Greg Riley! Hey! Greg Riley!
+Round and round, let’s skate the night away
+Clap your hands, lean into the beat
+Greg Riley’s got the whole place on its feet
+
+[Breakdown]
+Easy now, coast on by
+Give those wheels a little room to fly
+Clap once, clap twice, turn around
+Now bring that roller-boogie sound
+Greg! Riley! Greg! Riley!
+Everybody ready? Roll!
+
+[Final Chorus]
+Greg Riley! Hey! Greg Riley!
+Roll it, roll it, shout it all the way
+Greg Riley! Hey! Greg Riley!
+Round and round, let’s skate the night away
+Clap your hands, let the whole room meet
+Greg Riley’s got the whole place on its feet
+Greg Riley! Hey! Greg Riley!
+One more lap, one more hooray!
+
+[Outro]
+Roll on, roll on, what a night to remember
+Greg Riley—keep it rolling together</div></details></li>
+<li class="track"><span class="number">04</span><div class="track-name"><span class="person">Ed Matthew</span><span class="song">Ed Matthew</span><span class="genre">Atmospheric art pop</span></div><button type="button" class="select-track" data-id="263fa7c9-eda4-4040-ab1f-995281c0c427" data-name="Ed Matthew" data-person="Ed Matthew" aria-label="Select Ed Matthew's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/263fa7c9-eda4-4040-ab1f-995281c0c427" target="_blank" rel="noopener noreferrer" aria-label="Open Ed Matthew on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+A question folded into paper
+Turns once in the open hand
+
+[Verse 1]
+A line begins where maps grow quiet
+A small idea takes its time
+One thought leans toward another
+And finds a door in the design
+
+[Refrain]
+Ed Matthew
+Ed Matthew
+A name carried lightly
+Through the making of a day
+
+[Verse 2]
+There’s room to look again, to wonder
+To let the first answer wait
+A new shape gathers at the edges
+A careful turn can change the frame
+
+[Refrain]
+Ed Matthew
+Ed Matthew
+A name carried lightly
+Through the making of a day
+
+[Bridge]
+Not every road needs a signpost
+Not every thought must arrive
+Leave a little space around it
+See what comes into view
+
+[Final Refrain]
+Ed Matthew
+Ed Matthew
+Curiosity, unhurried
+A fresh beginning in the blue
+
+[Outro]
+One last question, softly turning
+Then the room lets silence through</div></details></li>
+<li class="track"><span class="number">05</span><div class="track-name"><span class="person">Mary</span><span class="song">Mary Makes the Parade (I've Got a Question!)</span><span class="genre">Cartoon-circus pop</span></div><button type="button" class="select-track" data-id="964039ee-fac9-4e8c-87cb-b31ee37986bb" data-name="Mary Makes the Parade (I've Got a Question!)" data-person="Mary" aria-label="Select Mary's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/964039ee-fac9-4e8c-87cb-b31ee37986bb" target="_blank" rel="noopener noreferrer" aria-label="Open Mary Makes the Parade (I've Got a Question!) on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+Roll up, the day is bright,
+A little grand parade is in sight!
+
+[Verse 1]
+At BMW &amp; MINI of Pittsburgh,
+The showroom doors swing wide,
+A row of polished possibilities
+And Mary at the heart of the ride.
+A ribbon of color, a gleam on the glass,
+A friendly hello as the moments pass;
+With a wink to the wonder, a wave to the floor,
+The whole place feels ready for more!
+
+[Pre-Chorus]
+So cue the confetti, let the good news begin,
+There’s a bright little spark when Mary walks in!
+
+[Chorus]
+Mary! Mary! Here comes the day!
+Pittsburgh’s got a reason to cheer and say:
+Mary! Mary! Hip-hip hooray!
+Make a little room for the joy on display!
+Round and round, let the happy notes play—
+Mary makes the moment a parade!
+
+[Call and Response]
+Lead: Mary, what’s that bright idea?
+Mary: I've got a question!
+Ensemble: She’s got a question!
+Lead: Mary, ask it loud and clear!
+Mary: I've got a question!
+Ensemble: A question for the whole parade!
+
+[Verse 2]
+A miniature wonder, a grand touring dream,
+A dashboard gleam and a sunroof beam;
+From the first hello to the keys in your hand,
+There’s a whole new adventure just waiting to land.
+The marimba skips and the brass gives a grin,
+While the showroom stories come tumbling in;
+No two journeys have quite the same view,
+And there’s room for a fresh one waiting for you!
+
+[Pre-Chorus]
+So lift up a smile, let the good times begin,
+There’s a bright little spark when Mary walks in!
+
+[Chorus]
+Mary! Mary! Here comes the day!
+Pittsburgh’s got a reason to cheer and say:
+Mary! Mary! Hip-hip hooray!
+Make a little room for the joy on display!
+Round and round, let the happy notes play—
+Mary makes the moment a parade!
+
+[Surprise Interruption]
+Ensemble: And now the grand finale—
+Mary: I've got a question!
+Ensemble: Right in the middle of the finale!
+Mary: I've got a question!
+All: Ask away, Mary!
+
+[Bridge]
+Tiptoe, tumble, turn the page,
+Every visit gets a little more stage;
+A wave, a laugh, a welcome in,
+That’s how a bright new day can begin!
+
+[Final Chorus]
+Mary! Mary! Here comes the day!
+Pittsburgh’s got a reason to cheer and say:
+Mary! Mary! Hip-hip hooray!
+Make a little room for the joy on display!
+Round and round, let the happy notes play—
+Mary makes the moment a parade!
+Mary! Mary! One more hooray!
+The whole town’s smiling all the way!
+
+[Outro]
+Ta-da! A twirl, a toot, a bow—
+Mary’s grand parade is taking a bow!
+Ba-dum-bop—ta-da!
+All: Mary!
+Mary: I've got a question!
+All: Ta-da!</div></details></li></ol>
+<p class="side-label">Side B · After hours</p><ol class="tracks" start="6"><li class="track"><span class="number">06</span><div class="track-name"><span class="person">Morgan</span><span class="song">Secret Mission at the Showroom</span><span class="genre">Cinematic spy noir</span></div><button type="button" class="select-track" data-id="e5d8dbf2-c6d3-4750-bb4b-08f8393adcb2" data-name="Secret Mission at the Showroom" data-person="Morgan" aria-label="Select Morgan's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/e5d8dbf2-c6d3-4750-bb4b-08f8393adcb2" target="_blank" rel="noopener noreferrer" aria-label="Open Secret Mission at the Showroom on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+The showroom clock slips past the hour
+A silver key waits by the flower
+Morgan checks the polished floor
+Then glides like nobody’s seen before
+
+[Verse 1]
+Past the MINI, soft as a cat
+Past the BMW, brim tipped flat
+One slow turn where the spotlights fall
+A perfect little getaway down the hall
+
+[Pre-Chorus]
+No alarms, just a wink and a grin
+Tonight’s small mystery is ours to begin
+
+[Chorus]
+It’s a secret mission, smooth and bright
+Morgan makes a clean escape tonight
+Through the showroom, cool and composed
+Where the velvet rope curls and the case is closed
+Secret mission, glide on through
+Every gleaming clue points back to you
+
+[Verse 2]
+A chrome reflection, a paper pass
+A map in a brochure beneath the glass
+The trumpet sighs; the clock says go
+Morgan takes the long way, moving slow
+
+[Pre-Chorus]
+No danger, no villains, no case to crack
+Just a stylish little loop and a perfect track
+
+[Chorus]
+It’s a secret mission, smooth and bright
+Morgan makes a clean escape tonight
+Through the showroom, cool and composed
+Where the velvet rope curls and the case is closed
+Secret mission, glide on through
+Every gleaming clue points back to you
+
+[Instrumental Suspense]
+
+[Bridge]
+One last glance at the cars in a row
+A quiet salute, then away we go
+The door swings wide on a golden cue
+The night keeps the secret; the story stays true
+
+[Final Chorus]
+It’s a secret mission, smooth and bright
+Morgan makes a clean escape tonight
+Through the showroom, cool and composed
+With a final wink as the curtain is closed
+Secret mission, glide on through
+Pittsburgh keeps the secret—just between us two
+
+[Outro]
+The clock strikes twelve; the hallway’s still
+Morgan disappears with a movie-star thrill</div></details></li>
+<li class="track"><span class="number">07</span><div class="track-name"><span class="person">Tiffany</span><span class="song">Tiffany, Set the Day in Motion</span><span class="genre">Acid jazz / neo-soul</span></div><button type="button" class="select-track" data-id="47d75254-9a72-48e7-bd1a-e66104dd0f8a" data-name="Tiffany, Set the Day in Motion" data-person="Tiffany" aria-label="Select Tiffany's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/47d75254-9a72-48e7-bd1a-e66104dd0f8a" target="_blank" rel="noopener noreferrer" aria-label="Open Tiffany, Set the Day in Motion on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Verse 1]
+Morning doors swing wide, the day gets moving
+A fresh hello, a hundred plans improving
+With a steady hand and a ready smile
+You make the busy hours feel worthwhile
+
+[Pre-Chorus]
+Every little detail, every passing call
+You bring the kind of spark that lifts us all
+
+[Chorus]
+Tiffany, Tiffany, you set the day in motion
+Tiffany, Tiffany, bright as a clear blue morning
+At BMW &amp; MINI of Pittsburgh, we’re rolling along
+Tiffany, Tiffany, you make a good day strong
+
+[Verse 2]
+Keys change hands and the conversations flow
+A little extra care in every hello
+From the first question to the final wave
+You bring the kind of welcome people save
+
+[Pre-Chorus]
+When the pace picks up, you find the groove
+With warmth and grace, you help things move
+
+[Chorus]
+Tiffany, Tiffany, you set the day in motion
+Tiffany, Tiffany, bright as a clear blue morning
+At BMW &amp; MINI of Pittsburgh, we’re rolling along
+Tiffany, Tiffany, you make a good day strong
+
+[Jazz Instrumental]
+
+[Bridge]
+A little laughter, a little style
+You turn a full schedule into a smile
+One team, one town, one fine-day feeling
+Good things happen when you’re dealing
+
+[Final Chorus]
+Tiffany, Tiffany, you set the day in motion
+Tiffany, Tiffany, bright as a clear blue morning
+At BMW &amp; MINI of Pittsburgh, sing it loud and strong
+Tiffany, Tiffany, you keep the good rolling on
+
+[Outro]
+Tiffany, Tiffany, the whole day’s rolling on
+BMW &amp; MINI of Pittsburgh
+Tiffany, Tiffany—what a way to carry on</div></details></li>
+<li class="track"><span class="number">08</span><div class="track-name"><span class="person">Chris</span><span class="song">Chris Lasko</span><span class="genre">Theatrical funk-rock</span></div><button type="button" class="select-track" data-id="081f91bb-add5-4535-8ec5-2d0a6f4b1026" data-name="Chris Lasko" data-person="Chris" aria-label="Select Chris's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/081f91bb-add5-4535-8ec5-2d0a6f4b1026" target="_blank" rel="noopener noreferrer" aria-label="Open Chris Lasko on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+Make a little room, Pittsburgh—here comes another plan!
+
+[Verse 1]
+Chris walks in with a notebook grin,
+One fresh thought and the gears spin.
+A better way to greet, report, or sell,
+He’s got a sketch and a “hear me out” as well.
+BMW, MINI, all in the mix,
+He’s turning loose ideas into useful tricks.
+
+[Pre-Chorus]
+A workflow here, a bright new app,
+A marketing spark and a tidy little map—
+You ask, “Are we done?” He says, “Almost… wait!”
+Then draws one more box and improves the whole slate.
+
+[Chorus]
+Hey, Chris Lasko—what’s the next big thing?
+Make it work, make it sing!
+Hey, Chris Lasko—one more bright idea,
+Then he rolls up his sleeves and makes it appear.
+From the showroom floor to a brand-new plan,
+If it can be built, he’s the kind of man—
+Hey, Chris Lasko, Pittsburgh, sing it loud:
+“Got another idea!”—and the whole room’s proud!
+
+[Verse 2]
+Dashboards, follow-ups, reports that behave,
+A clever little shortcut that the whole team saves.
+Some days it’s AI, some days it’s a game,
+Some days the name needs a much better name.
+He’ll pitch it with a grin, then get it underway,
+And somehow there’s a working version by the end of the day.
+
+[Pre-Chorus]
+A note on the board, a quick little test,
+A tweak, a laugh, then “Okay, this is best.”
+You say, “That’s plenty.” He says, “That could be true…”
+Then adds one small button—and a whole page too.
+
+[Chorus]
+Hey, Chris Lasko—what’s the next big thing?
+Make it work, make it sing!
+Hey, Chris Lasko—one more bright idea,
+Then he rolls up his sleeves and makes it appear.
+From the showroom floor to a brand-new plan,
+If it can be built, he’s the kind of man—
+Hey, Chris Lasko, Pittsburgh, sing it loud:
+“Got another idea!”—and the whole room’s proud!
+
+[Bridge]
+He doesn’t need a cape or a grand parade,
+Just a blank page, a team, and a plan well-made.
+A little self-mockery, a practical spark—
+He’ll build the thing before it leaves the whiteboard.
+
+[Final Chorus]
+Hey, Chris Lasko—what’s the next big thing?
+Make it work, make it sing!
+Hey, Chris Lasko—one more bright idea,
+Then he rolls up his sleeves and makes it appear.
+From the showroom floor to a brand-new plan,
+If it can be built, he’s the kind of man—
+Hey, Chris Lasko, Pittsburgh, sing it loud:
+“Got another idea!”—and the whole room’s proud!
+
+[Outro]
+One more idea?
+Well… maybe two!
+Chris Lasko—making things happen for you!</div></details></li>
+<li class="track"><span class="number">09</span><div class="track-name"><span class="person">J–Edge <span class="guest">GUEST</span></span><span class="song">Baum Boulevard</span><span class="genre">Old-school hip-hop</span></div><button type="button" class="select-track" data-id="b2534495-19c5-4f23-a09f-88787d5dc6c2" data-name="Baum Boulevard" data-person="J–Edge" aria-label="Select J–Edge's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/b2534495-19c5-4f23-a09f-88787d5dc6c2" target="_blank" rel="noopener noreferrer" aria-label="Open Baum Boulevard on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro]
+Baum Boulevard, the whole crew in the place
+J–Edge on the mic, put a smile on your face
+
+[Chorus]
+J–Edge! Make the whole floor say, “Hey!”
+BMW, MINI, bringing bright ideas our way
+J–Edge! Pittsburgh pride in every line
+Good people, good moves, and the teamwork’s right on time
+
+[Verse 1]
+Baum Boulevard, where the morning starts to roll
+Keys in the hand and a welcome at the door
+Sales floor buzzing, everybody knows the play
+Trade a little team banter, make a customer’s day
+BMW precision, MINI with a wink
+Two kinds of good taste, more choices than you think
+From the first hello to the walk-around tour
+We keep it sharp, keep it kind, keep the welcome warm
+Somebody’s got a sketch for a project after five
+Somebody’s got a fresh idea making sparks come alive
+Pass it down the line, let the whole crew contribute
+When the plan gets a little twist, we find a way through it
+
+[Chorus]
+J–Edge! Make the whole floor say, “Hey!”
+BMW, MINI, bringing bright ideas our way
+J–Edge! Pittsburgh pride in every line
+Good people, good moves, and the teamwork’s right on time
+
+[Verse 2]
+A little showroom rhythm, a lot of hometown heart
+Every role brings a piece, every voice brings an art
+“Which one fits your weekend?” “Which one fits your view?”
+We listen, trade a laugh, then we find the right clue
+From a bold BMW drive to a MINI turning tight
+There’s a perfect kind of fun for a Monday or a night
+No big talk needed, let the good work show
+One team, one welcome, let the good word grow
+Creative plans on the table, fresh pages in the stack
+A sharp line, bright concept, then we build on that
+So pass the mic around, let the whole crew chime
+Pittsburgh made the setting; we bring the shine in the rhyme
+
+[Final Chorus]
+J–Edge! Make the whole floor say, “Hey!”
+BMW, MINI, bringing bright ideas our way
+J–Edge! Pittsburgh pride, standing tall
+Baum Boulevard, good people—that’s the team, that’s all!
+J–Edge! Make the whole floor say, “Hey!”
+BMW, MINI, bringing bright ideas our way
+
+[Outro]
+Baum Boulevard, one team, good energy
+J–Edge—clean finish. Pittsburgh, that’s the finale.</div></details></li></ol>
+<p class="side-label">Bonus tracks · The Jim collection</p><ol class="tracks" start="10"><li class="track"><span class="number">10</span><div class="track-name"><span class="person">Jim</span><span class="song">Every Time I Turn Around (Jim's Not There)</span><span class="genre">Blues-rock stomp</span></div><button type="button" class="select-track" data-id="0693d614-dedb-4590-8a21-2d1fd513f6d0" data-name="Every Time I Turn Around (Jim's Not There)" data-person="Jim" aria-label="Select Jim's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/0693d614-dedb-4590-8a21-2d1fd513f6d0" target="_blank" rel="noopener noreferrer" aria-label="Open Every Time I Turn Around (Jim's Not There) on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro - guitar riff]
+Where'd he go?
+Anybody seen Jim?
+
+[Verse 1]
+I've got a question, got a car out back
+Got a pen and a pile of papers in a stack
+I look to the left, I look to the right
+He's just around the corner, or he's out of sight
+
+[Chorus - gang vocals]
+Every time I turn around, Jim's not there!
+Jim's not there! Jim's not there!
+I swear I saw him just a second ago
+Where in the world did that man go?
+Every time I turn around, Jim's not there!
+
+[Verse 2]
+Radio crackles, hear somebody call
+I chase that echo down the dealership hall
+I finally find him, I say hey, got a sec?
+Then the phone starts ringing and there he goes again!
+
+[Chorus]
+Every time I turn around, Jim's not there!
+Jim's not there! Jim's not there!
+I swear I saw him just a second ago
+Where in the world did that man go?
+Every time I turn around, Jim's not there!
+
+[Breakdown - half-time, shouted]
+Check the desk! (Not there!)
+Check the lot! (Not there!)
+Check the keys! (Not there!)
+Wait a minute... there he is!
+
+[Solo]
+
+[Final chorus]
+Every time I turn around, Jim's not there!
+Jim's not there! Jim's not there!
+It's all in good fun, we're right back on track
+Hey Jim, hang on, would you please come back?
+Every time I turn around, Jim's not there!
+
+[Outro - spoken over final chord]
+There he is!</div></details></li>
+<li class="track"><span class="number">11</span><div class="track-name"><span class="person">Jim</span><span class="song">Somewhere, Jim Forgot a Gift</span><span class="genre">Holiday power ballad</span></div><button type="button" class="select-track" data-id="a4e4fc0a-3391-4882-9d59-7ba66a201488" data-name="Somewhere, Jim Forgot a Gift" data-person="Jim" aria-label="Select Jim's track" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/a4e4fc0a-3391-4882-9d59-7ba66a201488" target="_blank" rel="noopener noreferrer" aria-label="Open Somewhere, Jim Forgot a Gift on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Verse 1]
+The showroom lights were shining bright
+The bows were tied with care
+We gathered for the gift exchange
+But one small gift wasn't there
+
+[Pre-chorus]
+We looked beneath the Christmas tree
+We looked beside the door
+And Jim said, with a sudden gasp,
+What was I coming for?
+
+[Chorus: huge choir]
+Somewhere, Jim forgot a gift!
+Lift your voices, spirits lift!
+At the spectrum-spanning, body-positive gift exchange
+One empty spot is looking strange
+Oh Jim, oh Jim, the whole room sings
+Next year remember to bring a thing!
+
+[Verse 2]
+Not a box, not a bag, not a ribbon in sight
+Just Jim and a smile on this festive night
+The team held hands, the sleigh bells rang
+And every single person sang
+
+[Bridge: spoken dramatically over piano]
+No judgment. No shame.
+Just... a missing present.
+
+[Final chorus: key change, mass choir]
+Somewhere, Jim forgot a gift!
+Lift your voices, spirits lift!
+At the spectrum-spanning, body-positive gift exchange
+It's all in fun, we'll never change
+Oh Jim, oh Jim, hear Christmas ring
+Next year remember to bring a thing!
+
+[Outro: choir softly]
+Bring a thing, Jim.
+Just bring a thing.</div></details></li></ol>
+<p class="side-label">Bonus tracks · The assistant search</p><ol class="tracks" start="12"><li class="track"><span class="number">12</span><div class="track-name"><span class="person">Gregg Lewis</span><span class="song">Anybody Seen an Assistant? · Take 1</span><span class="genre">Southern rock / blues rock</span></div><button type="button" class="select-track" data-id="5ea49ec7-7da2-4337-bc7e-8336f9bab3bc" data-name="Anybody Seen an Assistant? · Take 1" data-person="Gregg Lewis" aria-label="Select Anybody Seen an Assistant? take 1" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/5ea49ec7-7da2-4337-bc7e-8336f9bab3bc" target="_blank" rel="noopener noreferrer" aria-label="Open Anybody Seen an Assistant? take 1 on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro - twin guitars, spoken]
+Anybody seen an assistant?
+Come on, boys!
+
+[Verse 1]
+Gregg Lewis hit the floor with the keys in his hand,
+Three little questions and a perfectly good plan.
+Checked by the coffee, checked by the door,
+Somebody said, "Try the second floor."
+I need a little help, just a minute of your time,
+Got a whole lot of work and a line behind mine.
+
+[Chorus]
+Anybody seen an assistant?
+I've been lookin' all over this town.
+I need two hands for a five-hand job,
+And there ain't a good assistant around.
+Help me now! Somebody hear my call,
+I'm a one-man search party roaming these halls.
+Anybody seen an assistant?
+By the time I find one, they've gone across town!
+
+[Verse 2]
+Looked in the breezeway, looked by the lot,
+Found three empty chairs and a coffee gone hot.
+The radio crackled, I thought I was saved,
+Just another voice sayin' somebody else waved.
+I'm not askin' for miracles, I'm askin' for a hand,
+Just somebody who knows where the spare keys land.
+
+[Chorus]
+Anybody seen an assistant?
+I've been lookin' all over this town.
+I need two hands for a five-hand job,
+And there ain't a good assistant around.
+Help me now! Somebody hear my call,
+I'm a one-man search party roaming these halls.
+Anybody seen an assistant?
+By the time I find one, they've gone across town!
+
+[Bridge - half-time]
+Now I know they're all busy, runnin' this place,
+But the second I need one, they vanish without a trace.
+I heard a little footstep and turned with a grin—
+It was Jim walking out as I'm walking in.
+
+[Instrumental - twin lead guitar harmony, piano fills]
+
+[Final chorus - full band, call and response]
+Anybody seen an assistant? (Not yet!)
+I've been lookin' all over this town.
+I need two hands for a five-hand job,
+And there ain't a good assistant around.
+Help me now! Somebody hear my call,
+Gregg Lewis is still roaming these halls.
+Anybody seen an assistant? (Check the lot!)
+Well, I guess I'll do it myself!
+
+[Outro - comic band stop, spoken]
+Oh! There you are.
+...Never mind.</div></details></li>
+<li class="track"><span class="number">13</span><div class="track-name"><span class="person">Gregg Lewis</span><span class="song">Anybody Seen an Assistant? · Take 2</span><span class="genre">Southern rock / blues rock</span></div><button type="button" class="select-track" data-id="4a86bc8c-c592-4cb2-95ae-a40a71c3f50e" data-name="Anybody Seen an Assistant? · Take 2" data-person="Gregg Lewis" aria-label="Select Anybody Seen an Assistant? take 2" aria-pressed="false">▶ <span>Play</span></button><a class="direct" href="https://suno.com/song/4a86bc8c-c592-4cb2-95ae-a40a71c3f50e" target="_blank" rel="noopener noreferrer" aria-label="Open Anybody Seen an Assistant? take 2 on Suno">↗</a><details class="track-lyrics"><summary>Read lyrics</summary><div class="lyrics-body">[Intro - twin guitars, spoken]
+Anybody seen an assistant?
+Come on, boys!
+
+[Verse 1]
+Gregg Lewis hit the floor with the keys in his hand,
+Three little questions and a perfectly good plan.
+Checked by the coffee, checked by the door,
+Somebody said, "Try the second floor."
+I need a little help, just a minute of your time,
+Got a whole lot of work and a line behind mine.
+
+[Chorus]
+Anybody seen an assistant?
+I've been lookin' all over this town.
+I need two hands for a five-hand job,
+And there ain't a good assistant around.
+Help me now! Somebody hear my call,
+I'm a one-man search party roaming these halls.
+Anybody seen an assistant?
+By the time I find one, they've gone across town!
+
+[Verse 2]
+Looked in the breezeway, looked by the lot,
+Found three empty chairs and a coffee gone hot.
+The radio crackled, I thought I was saved,
+Just another voice sayin' somebody else waved.
+I'm not askin' for miracles, I'm askin' for a hand,
+Just somebody who knows where the spare keys land.
+
+[Chorus]
+Anybody seen an assistant?
+I've been lookin' all over this town.
+I need two hands for a five-hand job,
+And there ain't a good assistant around.
+Help me now! Somebody hear my call,
+I'm a one-man search party roaming these halls.
+Anybody seen an assistant?
+By the time I find one, they've gone across town!
+
+[Bridge - half-time]
+Now I know they're all busy, runnin' this place,
+But the second I need one, they vanish without a trace.
+I heard a little footstep and turned with a grin—
+It was Jim walking out as I'm walking in.
+
+[Instrumental - twin lead guitar harmony, piano fills]
+
+[Final chorus - full band, call and response]
+Anybody seen an assistant? (Not yet!)
+I've been lookin' all over this town.
+I need two hands for a five-hand job,
+And there ain't a good assistant around.
+Help me now! Somebody hear my call,
+Gregg Lewis is still roaming these halls.
+Anybody seen an assistant? (Check the lot!)
+Well, I guess I'll do it myself!
+
+[Outro - comic band stop, spoken]
+Oh! There you are.
+...Never mind.</div></details></li></ol>
 <footer><p class="note">An unofficial team celebration, made with Suno for the BMW &amp; MINI of Pittsburgh crew. Not a dealership advertisement or official BMW/MINI release.</p><p class="note">Share this listening page with the team. The songs are hosted by Suno; opening the links or using the embedded player connects to Suno.</p></footer></main>
 <script>
 const player=document.getElementById('suno-player'),title=document.getElementById('current'),link=document.getElementById('song-link'),region=document.getElementById('player');
